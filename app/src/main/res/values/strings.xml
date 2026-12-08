@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小米自动连点器 Pro</string>
+    <string name="accessibility_service_label">小米自动连点器 Pro（手势与连点引擎）</string>
+    <string name="accessibility_service_desc">用于免 Root 模拟手指点击、滑动以及回放录制的屏幕手势轨迹。本服务不读取或上传任何屏幕文字与个人隐私；运行期间按下音量减键可随时紧急停止。</string>
+</resources>
